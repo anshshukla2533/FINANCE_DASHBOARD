@@ -23,6 +23,8 @@ npm run preview
 ---
 
 ## Features
+<img width="957" height="447" alt="image" src="https://github.com/user-attachments/assets/7b7f0bcf-5d8e-440a-8b91-fe8cfdfb3b82" />
+
 
 ### Dashboard Overview
 - **4 Summary Cards** — Total Balance, Monthly Income, Monthly Expenses, Net Savings with % change vs last month
