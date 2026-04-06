@@ -2,23 +2,6 @@
 
 A clean, interactive finance dashboard built with React + Vite. Track income, expenses, and spending patterns with role-based access control, dark/light theming, and data persistence.
 
----
-
-## Quick Start
-
-```bash
-npm install
-npm run dev
-```
-
-Open [http://localhost:5173](http://localhost:5173)
-
-### Build for Production
-
-```bash
-npm run build
-npm run preview
-```
 
 ---
 
